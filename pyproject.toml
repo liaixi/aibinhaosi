@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wordmem"
+version = "0.1.0"
+authors = [{ name = "YourName" }]
+description = "艾宾浩斯单词记忆工具"
+requires-python = ">=3.10"
+dependencies = [
+  "flet>=0.24.0",
+  "wordcloud",
+  "pandas",
+  "openpyxl",
+  "pillow",
+  "numpy"
+]
+
+[tool.flet]
+app-name = "单词记忆"
+app-id = "com.lijun.wordmem"  # ✅ 修改成唯一反向域名格式，例 com.mytest.wordapp
+app-version = "0.1.0"
+app-build = 1
+orientation = "portrait"
+android-permissions = [
+  "android.permission.READ_EXTERNAL_STORAGE",
+  "android.permission.WRITE_EXTERNAL_STORAGE"
+]
